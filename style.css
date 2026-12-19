@@ -166,9 +166,9 @@ header {
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
   gap: 16px;
-  max-width: 720px;
+  max-width: 580px;
 }
 
 .stat-card {
@@ -280,10 +280,9 @@ section {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 22px;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
 }
 
@@ -291,6 +290,48 @@ section {
   border-color: var(--accent);
   background: var(--surface-hover);
   transform: translateY(-2px);
+}
+
+/* Feature Graphic Banner (16:9 / Play Store style) */
+.card-banner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #162238 0%, #0f172a 100%);
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.card:hover .card-banner img {
+  transform: scale(1.04);
+}
+
+.banner-fallback {
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(148, 163, 184, 0.7);
+  text-transform: uppercase;
+  padding: 12px;
+  text-align: center;
+}
+
+.card-body {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
 .card-meta {
@@ -322,18 +363,7 @@ section {
 .card p {
   font-size: 0.92rem;
   color: var(--muted);
-  margin-bottom: 14px;
-}
-
-.card-metrics {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.78rem;
-  background: #0b0f19;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 8px 12px;
-  color: var(--green);
-  margin-bottom: 14px;
+  margin-bottom: 16px;
 }
 
 .card-footer {

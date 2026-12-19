@@ -22,9 +22,10 @@
   </header>
 
   <main>
-    <!-- Hero -->
+    <!-- Hero with GLSL Shader Background -->
     <section class="hero">
-      <div class="container">
+      <canvas id="glsl-bg" aria-hidden="true"></canvas>
+      <div class="container hero-content">
         <div class="badge"><span class="dot"></span> Open to 100% Remote Senior Engineering Roles</div>
         <h1>Bhavesh Gorasiya<br /><span>Senior Unity &amp; XR Engineer</span></h1>
         <p>
@@ -79,7 +80,7 @@
               <span class="tag">Meta Quest / Oculus</span>
               <span class="tag">HoloLens 2</span>
               <span class="tag">AR Foundation</span>
-              <span class="tag">WebGL</span>
+              <span class="tag">WebGL / GLSL</span>
               <span class="tag">Single-Pass Instanced</span>
               <span class="tag">60 FPS Tuning</span>
             </div>
@@ -115,7 +116,7 @@
           <!-- Indie NEW: RestoFix -->
           <article class="card" data-category="indie">
             <div class="card-banner">
-              <img src="assets/restofix-feature.png" alt="RestoFix: Repair &amp; Restore feature graphic" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <img src="assets/restofix-feature.png" alt="RestoFix: Repair &amp; Restore feature graphic" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
               <div class="banner-fallback" style="display:none;">RestoFix Feature Graphic</div>
             </div>
             <div class="card-body">
@@ -132,7 +133,7 @@
           <!-- Indie: Arrow Escape -->
           <article class="card" data-category="indie">
             <div class="card-banner">
-              <img src="assets/arrow-escape-feature.png" alt="Arrow Escape: Arrow Puzzle feature graphic" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <img src="assets/arrow-escape-feature.png" alt="Arrow Escape: Arrow Puzzle feature graphic" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
               <div class="banner-fallback" style="display:none;">Arrow Escape Feature Graphic</div>
             </div>
             <div class="card-body">
@@ -149,7 +150,7 @@
           <!-- Indie: Spell Quest -->
           <article class="card" data-category="indie">
             <div class="card-banner">
-              <img src="assets/spell-quest-feature.png" alt="Spell Quest: Word Puzzle RPG feature graphic" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <img src="assets/spell-quest-feature.png" alt="Spell Quest: Word Puzzle RPG feature graphic" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
               <div class="banner-fallback" style="display:none;">Spell Quest Feature Graphic</div>
             </div>
             <div class="card-body">
@@ -166,7 +167,7 @@
           <!-- Studio: Pitch5T -->
           <article class="card" data-category="unity">
             <div class="card-banner">
-              <img src="assets/pitch5t-feature.png" alt="Pitch5T: PvP Cricket Battle feature graphic" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <img src="assets/pitch5t-feature.png" alt="Pitch5T: PvP Cricket Battle feature graphic" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
               <div class="banner-fallback" style="display:none;">Pitch5T Feature Graphic</div>
             </div>
             <div class="card-body">
@@ -175,7 +176,7 @@
               <p>Engineered real-time multiplayer PvP card battle loops and resolved multi-threaded network timing race conditions on a live mobile platform approaching 5M total downloads.</p>
               <div class="card-footer">
                 <span class="tag">Unity • Multiplayer</span>
-                <a href="https://play.google.com/store" class="card-link" target="_blank" rel="noopener">Google Play →</a>
+                <a href="https://play.google.com/store/apps/details?id=pitch5t.cricket.card.game.real.wccricket" class="card-link" target="_blank" rel="noopener">Google Play →</a>
               </div>
             </div>
           </article>
@@ -183,7 +184,7 @@
           <!-- Studio: Jigsaw India Travel -->
           <article class="card" data-category="unity">
             <div class="card-banner">
-              <img src="assets/jigsaw-india-feature.png" alt="Jigsaw: India Travel feature graphic" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <img src="assets/jigsaw-india-feature.png" alt="Jigsaw: India Travel feature graphic" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
               <div class="banner-fallback" style="display:none;">Jigsaw: India Travel</div>
             </div>
             <div class="card-body">
@@ -192,7 +193,7 @@
               <p>Single-handedly architected from scratch in Unity—building core puzzle-snapping logic, Addressables on-demand asset streaming, and resilient progression save systems.</p>
               <div class="card-footer">
                 <span class="tag">Unity • Addressables</span>
-                <a href="https://play.google.com/store" class="card-link" target="_blank" rel="noopener">Google Play →</a>
+                <a href="https://play.google.com/store/apps/details?id=fancy.jigsaw.india.travel.game.free" class="card-link" target="_blank" rel="noopener">Google Play →</a>
               </div>
             </div>
           </article>
@@ -200,7 +201,7 @@
           <!-- Studio: Immersive XR -->
           <article class="card" data-category="unity">
             <div class="card-banner">
-              <img src="assets/xr-meta-quest-feature.png" alt="Immersive XR &amp; Meta Quest Software feature graphic" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <img src="assets/xr-meta-quest-feature.png" alt="Immersive XR &amp; Meta Quest Software feature graphic" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
               <div class="banner-fallback" style="display:none;">Immersive XR &amp; VR</div>
             </div>
             <div class="card-body">
@@ -299,5 +300,6 @@
       });
     });
   </script>
+  <script src="shader.js"></script>
 </body>
 </html>
